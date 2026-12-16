@@ -1,0 +1,482 @@
+[
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.0,
+    "gamma": 1.0,
+    "rmse": 18.128256160222822
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.0,
+    "gamma": 1.2,
+    "rmse": 18.42645522632385
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.0,
+    "gamma": 0.8,
+    "rmse": 19.633164224566897
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.0,
+    "gamma": 1.5,
+    "rmse": 20.435692180036135
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.0,
+    "gamma": 1.0,
+    "rmse": 23.381131582349518
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.0,
+    "gamma": 0.8,
+    "rmse": 23.539545087949794
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.0,
+    "gamma": 0.6,
+    "rmse": 23.952117295045927
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.0,
+    "gamma": 1.2,
+    "rmse": 24.306234082327954
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.0,
+    "gamma": 0.6,
+    "rmse": 25.84258582303356
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 26.029632113762037
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.0,
+    "gamma": 1.5,
+    "rmse": 26.48124238529509
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 26.884153393005214
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 27.320826604237933
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 27.859601237416356
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 28.189447408503113
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 28.209078606292813
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 28.557840738265853
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 28.787485907589236
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 29.422022757574563
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 29.92812097908928
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 30.020754051393073
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 30.250998040093652
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/tahoma.ttf",
+    "size": 15,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 30.578727796909696
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 30.890030561834017
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/tahoma.ttf",
+    "size": 15,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 30.916528513132654
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 30.935871165026384
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 31.00749229823982
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 16,
+    "vertical": 1,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 31.329353351727143
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/tahoma.ttf",
+    "size": 15,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 32.11289639543944
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/tahoma.ttf",
+    "size": 15,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 33.20379091043606
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 33.28975775549828
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 33.31002027621872
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 33.3422257203734
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 33.81856597514029
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/arial.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 33.879514753597924
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 33.98406988874832
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/arial.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.2,
+    "rmse": 34.27509719612842
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/segoeui.ttf",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 34.42996629323801
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 34.87299007683566
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 35.064348805630736
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/arial.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 35.15199028364983
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 35.33991341760714
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 35.87972858728415
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/arial.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 1.5,
+    "rmse": 36.441507898692706
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/tahoma.ttf",
+    "size": 15,
+    "vertical": 4,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 36.606668947064755
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 1.0,
+    "gamma": 0.6,
+    "rmse": 36.94925691389097
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 1.0,
+    "gamma": 0.8,
+    "rmse": 38.283435517642005
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 0.5,
+    "gamma": 1.0,
+    "rmse": 38.52460249684267
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/arial.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 39.15429212405721
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 39.245966102425996
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.5,
+    "gamma": 0.6,
+    "rmse": 39.580371610601446
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.0,
+    "gamma": 1.0,
+    "rmse": 39.9258992164031
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": -0.5,
+    "gamma": 1.0,
+    "rmse": 40.087516561701314
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.0,
+    "gamma": 0.8,
+    "rmse": 40.1568152773654
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.0,
+    "gamma": 0.8,
+    "rmse": 40.185432809550406
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 15,
+    "vertical": 2,
+    "horizontal": 0.5,
+    "gamma": 0.8,
+    "rmse": 40.20211309399583
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyhl.ttc",
+    "size": 14,
+    "vertical": 3,
+    "horizontal": 1.0,
+    "gamma": 1.0,
+    "rmse": 40.25751196943512
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/Roboto-Regular.ttf",
+    "size": 15,
+    "vertical": 5,
+    "horizontal": 0.0,
+    "gamma": 1.2,
+    "rmse": 40.32020691796717
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 14,
+    "vertical": 4,
+    "horizontal": 0.0,
+    "gamma": 1.0,
+    "rmse": 40.33839936716244
+  },
+  {
+    "path": "/mnt/c/Windows/Fonts/msyh.ttc",
+    "size": 15,
+    "vertical": 3,
+    "horizontal": -0.5,
+    "gamma": 1.2,
+    "rmse": 40.421272547328904
+  }
+]

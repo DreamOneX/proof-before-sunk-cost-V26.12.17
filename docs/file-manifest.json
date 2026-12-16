@@ -1,0 +1,513 @@
+{
+  "description": "目录整理前所有非隐藏文件的原路径、迁移路径与哈希，以及整理后的哈希；content_changed 标记说明或读写路径改动。移出仓库的文件以 repository_status 标记，保留移出前的迁移路径与哈希。",
+  "files": [
+    {
+      "original_path": "check_bnb.py",
+      "organized_path": "scripts/check_bnb.py",
+      "bytes": 3039,
+      "original_sha256": "7200d615a829f358099850fc43abca491c31c674038acf2745a0e32ced8f4490",
+      "organized_sha256": "7200d615a829f358099850fc43abca491c31c674038acf2745a0e32ced8f4490",
+      "content_changed": false
+    },
+    {
+      "original_path": "confidence.json",
+      "organized_path": "data/confidence.json",
+      "bytes": 33205,
+      "original_sha256": "f8069d418815ccf47adb1cb112ccce44e5623068694bb7cbd5f58806714fea50",
+      "organized_sha256": "f8069d418815ccf47adb1cb112ccce44e5623068694bb7cbd5f58806714fea50",
+      "content_changed": false
+    },
+    {
+      "original_path": "eky/README.md",
+      "organized_path": "eky/README.md",
+      "bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "organized_sha256": "00f76ed58e4f64ab92ec625dd10726003e7d4689caeef74e67c7b04b4cd18e80",
+      "content_changed": true,
+      "change_description": "说明两轮共用关系、源码注释切换方式与第二轮候选匹配阴性结果"
+    },
+    {
+      "original_path": "eky/pyproject.toml",
+      "organized_path": "eky/pyproject.toml",
+      "bytes": 404,
+      "original_sha256": "ba5bb61eabd6f1269dfa5bcc50e077021275dd802a463101abb42b50371ddbed",
+      "organized_sha256": "ba5bb61eabd6f1269dfa5bcc50e077021275dd802a463101abb42b50371ddbed",
+      "content_changed": false
+    },
+    {
+      "original_path": "eky/src/eky/__init__.py",
+      "organized_path": "eky/src/eky/__init__.py",
+      "bytes": 1189,
+      "original_sha256": "722597b70619679dd27d800b138c57db0afc95114bc5d1a59e55a7bcaf33b837",
+      "organized_sha256": "722597b70619679dd27d800b138c57db0afc95114bc5d1a59e55a7bcaf33b837",
+      "content_changed": false
+    },
+    {
+      "original_path": "eky/uv.lock",
+      "organized_path": "eky/uv.lock",
+      "bytes": 14644,
+      "original_sha256": "530bd6ecb5af046a23634aa6d6874adae0a5d5a453f7a34f235a3d3b1bbb95ce",
+      "organized_sha256": "530bd6ecb5af046a23634aa6d6874adae0a5d5a453f7a34f235a3d3b1bbb95ce",
+      "content_changed": false
+    },
+    {
+      "original_path": "keys.txt",
+      "organized_path": "data/candidates.tsv",
+      "bytes": 3317760,
+      "original_sha256": "f32c61c4d0f3b60287cab97ba0d322930405928b9f64d7535e28868be1b2a3f1",
+      "organized_sha256": "f32c61c4d0f3b60287cab97ba0d322930405928b9f64d7535e28868be1b2a3f1",
+      "content_changed": false
+    },
+    {
+      "original_path": "keys_generate/confidence.json",
+      "organized_path": "data/archive/confidence-keygen-original.json",
+      "bytes": 39734,
+      "original_sha256": "d9409c5eb397f967291dcb0c593307a206afe7beb37ea004bbcc2050599b288a",
+      "organized_sha256": "d9409c5eb397f967291dcb0c593307a206afe7beb37ea004bbcc2050599b288a",
+      "content_changed": false
+    },
+    {
+      "original_path": "keys_generate/keys.txt",
+      "organized_path": "data/archive/candidates-keygen-original.tsv",
+      "bytes": 3317760,
+      "original_sha256": "f32c61c4d0f3b60287cab97ba0d322930405928b9f64d7535e28868be1b2a3f1",
+      "organized_sha256": "f32c61c4d0f3b60287cab97ba0d322930405928b9f64d7535e28868be1b2a3f1",
+      "content_changed": false
+    },
+    {
+      "original_path": "keys_generate/touch.py",
+      "organized_path": "keys_generate/archive/touch.py",
+      "bytes": 2466,
+      "original_sha256": "5a718c044c232fc3a199e4e63e89ef92f7c9c1978a25a547440e176613a10ac8",
+      "organized_sha256": "5a718c044c232fc3a199e4e63e89ef92f7c9c1978a25a547440e176613a10ac8",
+      "content_changed": false,
+      "repository_status": "moved_out",
+      "status_note": "初次目录整理后由用户移出仓库，当前存放位置未记录。"
+    },
+    {
+      "original_path": "keys_generate/touch_multi.py",
+      "organized_path": "keys_generate/archive/touch_multi.py",
+      "bytes": 3770,
+      "original_sha256": "a0b1c58a9a21a10f6335352c09f9d1ab9056d838b9f9aea36ae507b38fc51f29",
+      "organized_sha256": "a0b1c58a9a21a10f6335352c09f9d1ab9056d838b9f9aea36ae507b38fc51f29",
+      "content_changed": false,
+      "repository_status": "moved_out",
+      "status_note": "初次目录整理后由用户移出仓库，当前存放位置未记录。"
+    },
+    {
+      "original_path": "keys_generate/touch_preference.py",
+      "organized_path": "keys_generate/touch_preference.py",
+      "bytes": 8506,
+      "original_sha256": "bc5e14274dd4f7677522f9fd90e82aef8000e486a712b4e744c70c0e0e00ee62",
+      "organized_sha256": "9f3a6fef5e285796bd7781f5527c7af43a7d163519b8f4e0f0c6621800fb3c47",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-analysis-crop.png",
+      "organized_path": "mosaic/artifacts/mosaic-analysis-crop.png",
+      "bytes": 43970,
+      "original_sha256": "9ff4720dc5a7b1572804e3bec485ca3d2105bbbb8cbb073764ee6a7978630a00",
+      "organized_sha256": "9ff4720dc5a7b1572804e3bec485ca3d2105bbbb8cbb073764ee6a7978630a00",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-analysis-full.png",
+      "organized_path": "mosaic/artifacts/mosaic-analysis-full.png",
+      "bytes": 134846,
+      "original_sha256": "e9a5b5a1d1758493a6b46cc147192cc86eabcbeb4fc4928f2d96cc032a9e7298",
+      "organized_sha256": "e9a5b5a1d1758493a6b46cc147192cc86eabcbeb4fc4928f2d96cc032a9e7298",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-confidence-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-confidence-results.json",
+      "bytes": 93914,
+      "original_sha256": "0a991637b914fcfff2b25c6160e9aabce9515b58184de61828367499fd99f242",
+      "organized_sha256": "0a991637b914fcfff2b25c6160e9aabce9515b58184de61828367499fd99f242",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-confidence.py",
+      "organized_path": "mosaic/scripts/mosaic-confidence.py",
+      "bytes": 6558,
+      "original_sha256": "61ab4d18e0dee81b310c718cc665419f9e9421732903f1905adf90e128a40b47",
+      "organized_sha256": "14758d5735e75824613999ed62ba37ac075574f7ad78e47ca6245758bcbb7ee0",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-font-comparison.png",
+      "organized_path": "mosaic/artifacts/mosaic-font-comparison.png",
+      "bytes": 506949,
+      "original_sha256": "ff2ef6ab6923e7523f992254922f7ddf6e7a9f7afacf8bde0439c8527c32c835",
+      "organized_sha256": "ff2ef6ab6923e7523f992254922f7ddf6e7a9f7afacf8bde0439c8527c32c835",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-font-fit.py",
+      "organized_path": "mosaic/scripts/mosaic-font-fit.py",
+      "bytes": 3957,
+      "original_sha256": "84bfb03465e2322a2d04faa58aa266392ac037d770e69c38e22b397faf02d368",
+      "organized_sha256": "4cab1b7786aaa3b2a9a673b24a4d7b6f5dbd052b363d961befd59f781887e276",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-font-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-font-results.json",
+      "bytes": 22719,
+      "original_sha256": "06f2927712d15f93b28a6bd2d4c6ebb01353afebfaacf03e121b3fd065145686",
+      "organized_sha256": "06f2927712d15f93b28a6bd2d4c6ebb01353afebfaacf03e121b3fd065145686",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-binary-fit.py",
+      "organized_path": "mosaic/scripts/mosaic-lcd-binary-fit.py",
+      "bytes": 2504,
+      "original_sha256": "9d67ee4a6b1f47f045cabfbe1529d0efd0d453f48541c131f55e8d7426783d4b",
+      "organized_sha256": "c413016e3254bd55382677cadfc848a03f70be8a4583c18dde83b144a9d31863",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-binary-ranking.json",
+      "organized_path": "mosaic/artifacts/mosaic-lcd-binary-ranking.json",
+      "bytes": 8202,
+      "original_sha256": "37ef9627c1c8f60b96adb88331f5a802ad77e10570b83bf2a138f912faf443ab",
+      "organized_sha256": "37ef9627c1c8f60b96adb88331f5a802ad77e10570b83bf2a138f912faf443ab",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-binary-templates.json",
+      "organized_path": "mosaic/artifacts/mosaic-lcd-binary-templates.json",
+      "bytes": 63151,
+      "original_sha256": "2550b63cde238d53fa3a42a8be8c33619e9cc541ae620082f8659c365773c398",
+      "organized_sha256": "2550b63cde238d53fa3a42a8be8c33619e9cc541ae620082f8659c365773c398",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-fit.py",
+      "organized_path": "mosaic/scripts/mosaic-lcd-fit.py",
+      "bytes": 2239,
+      "original_sha256": "6813220819e202099944848ad04e88d1b98e6c8ac1f979e0a7e0b11971589122",
+      "organized_sha256": "dbaef05d958ae046d908cf79e3e335889e879c6ac9826fe71cb179940d242e6a",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-ranking.json",
+      "organized_path": "mosaic/artifacts/mosaic-lcd-ranking.json",
+      "bytes": 7088,
+      "original_sha256": "1b234a0c57dea8c504f188dc9caeedf228e9d4ae7164645ccf3a8490f7210847",
+      "organized_sha256": "1b234a0c57dea8c504f188dc9caeedf228e9d4ae7164645ccf3a8490f7210847",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-render",
+      "organized_path": "mosaic/artifacts/mosaic-lcd-render",
+      "bytes": 16672,
+      "original_sha256": "a8d6e2be729a7d47fbb263375176b9c942bf5b2209965ed48b831bba89e244a7",
+      "organized_sha256": "a8d6e2be729a7d47fbb263375176b9c942bf5b2209965ed48b831bba89e244a7",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-render.c",
+      "organized_path": "mosaic/scripts/mosaic-lcd-render.c",
+      "bytes": 2755,
+      "original_sha256": "30ad7dd04b21f204ee2aa356334e2883d7943e1e21bb66e7a2341e63a3bf6d01",
+      "organized_sha256": "30ad7dd04b21f204ee2aa356334e2883d7943e1e21bb66e7a2341e63a3bf6d01",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-lcd-templates.json",
+      "organized_path": "mosaic/artifacts/mosaic-lcd-templates.json",
+      "bytes": 114223,
+      "original_sha256": "be2d6d0efac504559c22260704a109a3bbddceecac4ec40a9aab26c66c1bba9f",
+      "organized_sha256": "be2d6d0efac504559c22260704a109a3bbddceecac4ec40a9aab26c66c1bba9f",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-reconstruct-font-comparison.png",
+      "organized_path": "mosaic/artifacts/mosaic-reconstruct-font-comparison.png",
+      "bytes": 11932,
+      "original_sha256": "7181b2f0e0db2d57514dc07705798a3d4ddf4b0770e8c091fe5264773ec2c30c",
+      "organized_sha256": "7181b2f0e0db2d57514dc07705798a3d4ddf4b0770e8c091fe5264773ec2c30c",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-reconstruct-font-ranking.json",
+      "organized_path": "mosaic/artifacts/mosaic-reconstruct-font-ranking.json",
+      "bytes": 9782,
+      "original_sha256": "2da7e2069d923a0b104dfab88ed7559b481b44ae2fbb5b42115b9ffd760b3201",
+      "organized_sha256": "2da7e2069d923a0b104dfab88ed7559b481b44ae2fbb5b42115b9ffd760b3201",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-reconstruct-font-templates.json",
+      "organized_path": "mosaic/artifacts/mosaic-reconstruct-font-templates.json",
+      "bytes": 30099,
+      "original_sha256": "05246ccd2c79f2af36782658b678c846929001473d2f60e453368546cdf02059",
+      "organized_sha256": "05246ccd2c79f2af36782658b678c846929001473d2f60e453368546cdf02059",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-reconstruct-fonts.py",
+      "organized_path": "mosaic/scripts/mosaic-reconstruct-fonts.py",
+      "bytes": 3508,
+      "original_sha256": "0b4be7586ec3b958257e21bda5b07a0d81639ac4b37ce86f953a1373c4e3db1e",
+      "organized_sha256": "f90096dab001e2237e92a1e731169470fc8347c16d21007e548794744e754b87",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-holdout-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-assess-holdout-results.json",
+      "bytes": 100931,
+      "original_sha256": "ef9990b2116dad5c497e5e9ad9ac6bcf95bceaed6d5bab9a993e664664527739",
+      "organized_sha256": "ef9990b2116dad5c497e5e9ad9ac6bcf95bceaed6d5bab9a993e664664527739",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-holdout.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-assess-holdout.py",
+      "bytes": 4540,
+      "original_sha256": "aa3cacb536fde55263b6dd621abb095ec98fc85982dc80e1f4548b753e9cee52",
+      "organized_sha256": "b24e4292f8dccb64e4389232c22d445976fb882740c2a59558442777daf67ef3",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-phase-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-assess-phase-results.json",
+      "bytes": 236247,
+      "original_sha256": "6bca25442b98797798e44e2f81febdc3ff8846e9cf0b396904c141c0ac5f6eaa",
+      "organized_sha256": "6bca25442b98797798e44e2f81febdc3ff8846e9cf0b396904c141c0ac5f6eaa",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-phase.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-assess-phase.py",
+      "bytes": 2760,
+      "original_sha256": "2d14c81e04000f4d8d7080d9705ea5ba559ae5802945d3078f455f3452d9d445",
+      "organized_sha256": "f8c039c70c0d2a1526f3fb6add3e9beaf9d4d34832619edc3c5dd123f3bccdca",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-rgb-separation.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-assess-rgb-separation.json",
+      "bytes": 39781,
+      "original_sha256": "63211deca70740cff2200f09fbd672f4ef4c217ef1334bc8307f3aa9fbcd6184",
+      "organized_sha256": "63211deca70740cff2200f09fbd672f4ef4c217ef1334bc8307f3aa9fbcd6184",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-rgb.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-assess-rgb.py",
+      "bytes": 2509,
+      "original_sha256": "61f2ff4725b4b6aa79557f1743b79b7b2c1f4342ead18a860b573e63459f2e83",
+      "organized_sha256": "d572eabade9f88051bf1a8cac405da596fb4324021362b07565a45c5fdbed44c",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-tail-joint-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-assess-tail-joint-results.json",
+      "bytes": 751685,
+      "original_sha256": "a1169c3f9b5962f4123995b4c2989fa8817cf295fb13832fa3ff67d0a63754eb",
+      "organized_sha256": "a1169c3f9b5962f4123995b4c2989fa8817cf295fb13832fa3ff67d0a63754eb",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-tail-results.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-assess-tail-results.json",
+      "bytes": 242194,
+      "original_sha256": "f848de00a88013819ab2eaf91a9ad5cd32342bedae00d2efe102aaaca37e551e",
+      "organized_sha256": "f848de00a88013819ab2eaf91a9ad5cd32342bedae00d2efe102aaaca37e551e",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-assess-tail.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-assess-tail.py",
+      "bytes": 3363,
+      "original_sha256": "8da54f6a5bb9649011aa10e4c0cfab734c5eeef4ca816fe2d8e02c660125bc41",
+      "organized_sha256": "90c36e9941ef927311d5b59eb4ca78aff4d0b9840174674c7edf1087a2a3675e",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-boundaries.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-boundaries.py",
+      "bytes": 4026,
+      "original_sha256": "cc4fc29ffbbfaf7a751216adf2604e3f1acad35d5eba82dd1072cf42212745b7",
+      "organized_sha256": "8720f959d7de14d2727d739866e185cda077f65ab3fe04688f1f535723415d8c",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-boundary-stats.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-boundary-stats.json",
+      "bytes": 17831,
+      "original_sha256": "1c7f745200bae566f3d00d39362ce77bea05badfe769d370e7be8f36ca930bc8",
+      "organized_sha256": "1c7f745200bae566f3d00d39362ce77bea05badfe769d370e7be8f36ca930bc8",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-glyph-padded.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-glyph-padded.json",
+      "bytes": 127476,
+      "original_sha256": "2e9fac901b082da1c5b5a8e71d9788ff0dde6c54917a749ad3c5f42181cb7c26",
+      "organized_sha256": "2e9fac901b082da1c5b5a8e71d9788ff0dde6c54917a749ad3c5f42181cb7c26",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-glyph-records.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-glyph-records.json",
+      "bytes": 324621,
+      "original_sha256": "ce6caec76e0de489ce7e57b8a6789f8d5903db471cab76e3004ad46df14334c7",
+      "organized_sha256": "ce6caec76e0de489ce7e57b8a6789f8d5903db471cab76e3004ad46df14334c7",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-glyph-rgb.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-glyph-rgb.json",
+      "bytes": 58650,
+      "original_sha256": "168dfecca1cfb81846a3f53756d8da46eab72032162801470a81d6de869297b1",
+      "organized_sha256": "168dfecca1cfb81846a3f53756d8da46eab72032162801470a81d6de869297b1",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference-first.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inference-first.json",
+      "bytes": 37750,
+      "original_sha256": "c6617d24f7b9fda9a652fb49f91e300fb9a2995489ba1cab400c9f30c30c6f0b",
+      "organized_sha256": "c6617d24f7b9fda9a652fb49f91e300fb9a2995489ba1cab400c9f30c30c6f0b",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference-json-full.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inference-json-full.json",
+      "bytes": 216888,
+      "original_sha256": "980e0d1a81bdb03ec3eb13b34393e60861839996fe319ebf73ff61fd7172cf63",
+      "organized_sha256": "980e0d1a81bdb03ec3eb13b34393e60861839996fe319ebf73ff61fd7172cf63",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference-json-full.log",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inference-json-full.log",
+      "bytes": 6272,
+      "original_sha256": "e271ca96394b9bdf987399c09c545d5d21c2fbd0599feb0266add737ebb7eb2f",
+      "organized_sha256": "e271ca96394b9bdf987399c09c545d5d21c2fbd0599feb0266add737ebb7eb2f",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference-main.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inference-main.json",
+      "bytes": 524430,
+      "original_sha256": "a0a0a25bf53c847df1909cf3e777c53d55487a6a7d40f3ffc755deb962407fbe",
+      "organized_sha256": "a0a0a25bf53c847df1909cf3e777c53d55487a6a7d40f3ffc755deb962407fbe",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference-main.log",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inference-main.log",
+      "bytes": 17472,
+      "original_sha256": "fd040ddb8c13b4e224ca75e019b6605f94d68158e768abab7cc2d465e09a1391",
+      "organized_sha256": "fd040ddb8c13b4e224ca75e019b6605f94d68158e768abab7cc2d465e09a1391",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inference.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-inference.py",
+      "bytes": 13578,
+      "original_sha256": "04ec0b40b9d6e855fc04137dd65455add22be1a67162ba7161541f2636366af0",
+      "organized_sha256": "321aeff2e9eb5b131be70dfa15b6db165cdbfe22598e7e5ffb73adfab89e660e",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-input-float.npy",
+      "organized_path": "mosaic/artifacts/mosaic-refined-input-float.npy",
+      "bytes": 1431968,
+      "original_sha256": "800dd48473c8a66b70521f6a40bbc2c5bd12d22f4b52f8e5314ce83adb450452",
+      "organized_sha256": "800dd48473c8a66b70521f6a40bbc2c5bd12d22f4b52f8e5314ce83adb450452",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-input-rgb.npy",
+      "organized_path": "mosaic/artifacts/mosaic-refined-input-rgb.npy",
+      "bytes": 179108,
+      "original_sha256": "c7a2692344c8d617680d5794f5a23663be4e1499c512f17cf075eee0ff626912",
+      "organized_sha256": "c7a2692344c8d617680d5794f5a23663be4e1499c512f17cf075eee0ff626912",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-input-rgb.png",
+      "organized_path": "mosaic/artifacts/mosaic-refined-input-rgb.png",
+      "bytes": 3023,
+      "original_sha256": "fa4eb1c3bc97cd7771d970a6171284a442d9b4ce70eea035d3c703430062d624",
+      "organized_sha256": "fa4eb1c3bc97cd7771d970a6171284a442d9b4ce70eea035d3c703430062d624",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inverse-stats.json",
+      "organized_path": "mosaic/artifacts/mosaic-refined-inverse-stats.json",
+      "bytes": 2887,
+      "original_sha256": "e6606c2b0ed7b76e3e82051cde009be71e51195af7579d8a774140f9ad4e8e61",
+      "organized_sha256": "e6606c2b0ed7b76e3e82051cde009be71e51195af7579d8a774140f9ad4e8e61",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-inverse.py",
+      "organized_path": "mosaic/scripts/mosaic-refined-inverse.py",
+      "bytes": 5537,
+      "original_sha256": "61fb57ee4bdab099ddbe66d00da797faf618bd04d0262b968a9f3a35079c46cd",
+      "organized_sha256": "5a112b6d7fad45889e0daa2b96c2988b2395057a6c8a59dde265c45ff87a210f",
+      "content_changed": true,
+      "change_description": "迁移涉及的输入输出路径调整"
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-replay.png",
+      "organized_path": "mosaic/artifacts/mosaic-refined-replay.png",
+      "bytes": 27860,
+      "original_sha256": "26fdf7dcb01c6beaa85b2c1f0a4a2c6f72927bef1c96c954f3972973a572a639",
+      "organized_sha256": "26fdf7dcb01c6beaa85b2c1f0a4a2c6f72927bef1c96c954f3972973a572a639",
+      "content_changed": false
+    },
+    {
+      "original_path": "mosaic/mosaic-refined-target-rgb.npy",
+      "organized_path": "mosaic/artifacts/mosaic-refined-target-rgb.npy",
+      "bytes": 1568,
+      "original_sha256": "cb158736c1418530461ba674d4e99262a0755d23b06d7fd08467090560c88fce",
+      "organized_sha256": "cb158736c1418530461ba674d4e99262a0755d23b06d7fd08467090560c88fce",
+      "content_changed": false
+    },
+    {
+      "original_path": "others/mosaic-analysis.md",
+      "organized_path": "docs/mosaic-analysis.md",
+      "bytes": 7875,
+      "original_sha256": "a5c3e2b7ae4260f13e01191c260cc3e40a36a23278d51031f92b9972b053f30d",
+      "organized_sha256": "a5c3e2b7ae4260f13e01191c260cc3e40a36a23278d51031f92b9972b053f30d",
+      "content_changed": false
+    },
+    {
+      "original_path": "others/mosaic-confidence.md",
+      "organized_path": "docs/mosaic-confidence.md",
+      "bytes": 8627,
+      "original_sha256": "aef6126f0036a63bd02f38d04c31e04b77fabf70793883daac0d68ce9ce47210",
+      "organized_sha256": "b817f7e68de6978d7d5fe9cea681a524438556d018a330dce55fda91586bd42f",
+      "content_changed": true,
+      "change_description": "更新归档路径与公开背景，保留原模型分析并补记最终候选匹配阴性结果"
+    },
+    {
+      "original_path": "others/mosaic.html",
+      "organized_path": "docs/mosaic.html",
+      "bytes": 11520,
+      "original_sha256": "25f47e3979d2755438018a911b9e5d136f315d609157b16c0a8d3d43f3840306",
+      "organized_sha256": "25f47e3979d2755438018a911b9e5d136f315d609157b16c0a8d3d43f3840306",
+      "content_changed": false
+    }
+  ],
+  "organized_on": "2026-12-17"
+}

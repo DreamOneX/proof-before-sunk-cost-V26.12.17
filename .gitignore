@@ -1,0 +1,29 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build outputs
+build/
+dist/
+
+# Local environment and provider state
+.agents/
+.aws/
+.codex/
+.env
+.env.*
+!.env.example
+
+# Fresh experiment outputs; archived records remain visible to Git
+/mosaic/runs/
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

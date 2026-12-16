@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一张马赛克，多少种原图？</title>
+<style>
+  * { box-sizing: border-box }
+  :root { color-scheme: light; --ink: #182721; --muted: #53665e; --green: #006b53; --line: #ced8ce }
+  body { margin: 0; background: #f6f7f1; color: var(--ink); font: 16px/1.6 system-ui, 'Noto Sans CJK SC', sans-serif }
+  main { width: min(1040px, 92%); margin: auto; padding: 36px 0 }
+  header, .controls, .choices, .actions, .numbers, .caption { display: flex; align-items: center; flex-wrap: wrap; gap: 10px }
+  header, .controls, .caption { justify-content: space-between }
+  h1 { font-size: clamp(25px, 4vw, 38px); margin: 0; letter-spacing: -.035em }
+  p, figure { margin: 0 }
+  .intro, .caption, footer, details { color: var(--muted) }
+  .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: var(--green); letter-spacing: .1em; margin-bottom: 6px }
+  .icon { background: conic-gradient(#006b53 25%, #bed575 0 50%, #006b53 0 75%, #bed575 0); width: 20px; height: 20px }
+  button { cursor: pointer; border: 1px solid var(--line); color: var(--ink); background: white; padding: 8px 15px; border-radius: 8px; font-family: inherit; font-size: 14px; font-weight: 600 }
+  button:hover { border-color: var(--green) }
+  button:focus-visible, summary:focus-visible { outline: 3px solid #b67711; outline-offset: 3px }
+  button[aria-pressed="true"], #new { color: white; background: var(--green); border-color: var(--green) }
+  button:disabled { opacity: .5; cursor: default }
+  .controls { margin: 24px 0 18px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 14px; font-weight: 600 }
+  .choices { gap: 6px }
+  .boards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 3vw, 32px) }
+  .caption { margin-bottom: 9px; font-size: 13px; gap: 3px }
+  .caption strong { font-size: 16px; color: var(--ink) }
+  canvas { width: 100%; height: auto; display: block; image-rendering: pixelated; outline: 1px solid #b4bfb6 }
+  #check { margin: 16px 0; text-align: center; font-weight: 600; color: var(--green) }
+  .result { background: #103e35; color: #fff; padding: 22px 28px; border-radius: 14px }
+  .numbers { justify-content: space-between; gap: 14px 26px }
+  .numbers small { display: block; color: #d7e9e1; font-size: 14px }
+  .numbers strong { display: block; font-size: clamp(20px, 2.6vw, 29px); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; letter-spacing: -.025em }
+  #bits { color: #def88a }
+  .bar { height: 9px; margin: 16px 0 10px; border-radius: 5px; overflow: hidden; background: #56786e }
+  #fill { background: #def88a; height: 100% }
+  #description { font-size: 14px; color: #e7f1ed }
+  details { padding: 16px 0; font-size: 14px; border-bottom: 1px solid var(--line) }
+  summary { font-weight: 600; color: var(--ink); cursor: pointer }
+  details p { margin-top: 8px }
+  footer { font-size: 13px; margin-top: 12px }
+  @media (max-width: 660px) {
+    main { padding: 18px 0 }
+    .controls { margin: 16px 0; padding-top: 14px }
+    .actions { margin-top: 4px }
+    button { padding: 7px 10px }
+    .boards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+    figure:nth-child(2) { grid-area: 2 / 1 / 3 / 3; width: 65%; justify-self: center }
+    .caption { font-size: 12px; margin-bottom: 5px }
+    .caption strong { font-size: 14px }
+    .result { padding: 16px }
+    .numbers > div:first-child { width: 100% }
+    #check { font-size: 14px }
+  }
+</style>
+<main>
+  <div class="eyebrow"><span class="icon"></span>信息论小实验　/　80 BIT</div>
+  <header>
+    <div>
+      <h1>一张马赛克，多少种原图？</h1>
+      <p class="intro">每格独立抛一次硬币，决定黑白。试试把同一张图打上不同大小的马赛克。</p>
+    </div>
+    <div class="actions">
+      <button id="reset" disabled>首张样本</button>
+      <button id="new">换一张随机图</button>
+    </div>
+  </header>
+  <section class="controls" aria-label="打码方式">
+    <span>每块的宽 × 高（格）</span>
+    <div class="choices" role="group" aria-label="选择打码方式">
+      <button data-size="1,1">不打码</button>
+      <button data-size="2,1">2 × 1</button>
+      <button data-size="2,2" aria-pressed="true">2 × 2</button>
+      <button data-size="5,4">5 × 4</button>
+      <button data-size="10,8">10 × 8</button>
+      <button data-size="0,0">纯色覆盖</button>
+    </div>
+  </section>
+  <div class="boards">
+    <figure>
+      <figcaption class="caption"><strong>原图 A</strong><span id="sample">首张样本</span></figcaption>
+      <canvas id="original" width="10" height="8" aria-label="含有 80 个随机黑白格的原图 A"></canvas>
+    </figure>
+    <figure>
+      <figcaption class="caption"><strong>处理结果</strong><span id="blocks"></span></figcaption>
+      <canvas id="mosaic" width="10" height="8" aria-label="打码后的图案"></canvas>
+    </figure>
+    <figure>
+      <figcaption class="caption"><strong id="otherTitle">另一张原图 B</strong><span id="difference"></span></figcaption>
+      <canvas id="other" width="10" height="8" aria-label="与原图 A 处理结果相同的黑白图 B"></canvas>
+    </figure>
+  </div>
+  <section aria-live="polite" aria-atomic="true">
+    <p id="check"></p>
+    <div class="result">
+      <div class="numbers">
+        <div><small>符合当前结果的原图总数</small><strong id="count"></strong></div>
+        <div><small>这张图剩余的不确定性</small><strong id="bits"></strong></div>
+        <div><small>同种打码下的理论平均值</small><strong id="mean"></strong></div>
+      </div>
+      <div class="bar" aria-hidden="true"><div id="fill"></div></div>
+      <p id="description"></p>
+    </div>
+  </section>
+  <details>
+    <summary>怎么算出原图数量？</summary>
+    <p>每块用平均灰度填满。例如 2 × 2 的方块里有 2 格白色，灰度就能告诉我们白格数，却无法区分它们的 6 种排法。这个实验里每块最多 80 格，8 位灰度足以区分每一种白格数。</p>
+    <p id="example"></p>
+    <p>每块有 n 格，其中 k 格白色，就有 C(n, k) 种排法。各块互不重叠，将排法数相乘得到原图总数 N。所有原图等概率，所以观察到当前结果后，剩余的不确定性为 log₂ N 比特。</p>
+    <p>理论平均值按各块出现 k 格白色的概率 C(n, k) / 2ⁿ 加权平均 log₂ C(n, k)，再乘以块数。它描述反复换随机图时的平均剩余比特数。</p>
+  </details>
+  <footer>仅适用于独立、等概率的黑白格。这里没有模拟文字排版或真实截图。所有计算均在本地完成。</footer>
+</main>
+<script>
+  const element = id => document.getElementById(id)
+  const first = [
+    '1101110111', '0101100000', '1000101111', '1111110011',
+    '0011111110', '0100001110', '0000000010', '0001001001'
+  ].join('').split('').map(Number)
+  const controls = document.querySelectorAll('[data-size]')
+  let original = first
+  let selected = document.querySelector('[aria-pressed=true]')
+
+  function binomialRow(size) {
+    const row = [1n]
+    for (let count = 1; count <= size; count++) {
+      row.push(row[count - 1] * BigInt(size - count + 1) / BigInt(count))
+    }
+    return row
+  }
+
+  function groups(width, height) {
+    const blocks = []
+    for (let top = 0; top < 8; top += height) {
+      for (let left = 0; left < 10; left += width) {
+        blocks.push(Array.from({length: width * height}, (_, index) =>
+          (top + Math.floor(index / width)) * 10 + left + index % width))
+      }
+    }
+    return blocks
+  }
+
+  function mask(board, blocks, covered) {
+    const pixels = new Uint8Array(80)
+    if (covered) return pixels.fill(128)
+    for (const block of blocks) {
+      const whites = block.reduce((sum, index) => sum + board[index], 0)
+      const gray = Math.round(255 * whites / block.length)
+      for (const index of block) pixels[index] = gray
+    }
+    return pixels
+  }
+
+  function paint(id, pixels) {
+    const context = element(id).getContext('2d')
+    pixels.forEach((gray, index) => {
+      context.fillStyle = `rgb(${gray},${gray},${gray})`
+      context.fillRect(index % 10, Math.floor(index / 10), 1, 1)
+    })
+  }
+
+  function render() {
+    const [width, height] = selected.dataset.size.split(',').map(Number)
+    const covered = width === 0
+    const blocks = covered ? [] : groups(width, height)
+    const size = width * height
+    const choices = binomialRow(size)
+    const other = original.map(value => 1 - value)
+    let count = covered ? 2n ** 80n : 1n
+    const frequencies = Array(size + 1).fill(0)
+    for (const block of blocks) {
+      const whites = block.reduce((sum, index) => sum + original[index], 0)
+      frequencies[whites]++
+      count *= choices[whites]
+      block.forEach((index, position) => {
+        other[index] = original[block[(position + 1) % size]]
+      })
+    }
+    const result = mask(original, blocks, covered)
+    const comparison = mask(other, blocks, covered)
+    const identical = result.every((gray, index) => gray === comparison[index])
+    const different = original.filter((value, index) => value !== other[index]).length
+    const bits = Math.log2(Number(count))
+    const mean = covered ? 80 : blocks.length * choices.reduce((sum, ways) =>
+      sum + Number(ways) / 2 ** size * Math.log2(Number(ways)), 0)
+
+    paint('original', original.map(value => 255 * value))
+    paint('other', other.map(value => 255 * value))
+    paint('mosaic', result)
+    controls.forEach(button => button.setAttribute('aria-pressed', String(button === selected)))
+    element('reset').disabled = original === first
+    element('sample').textContent = original === first ? '首张样本' : '随机样本'
+    element('blocks').textContent = covered ? '完全覆盖' : `${blocks.length} 块`
+    element('otherTitle').textContent = different ? '另一张原图 B' : '唯一原图'
+    element('difference').textContent = `相差 ${different} 格`
+    element('check').textContent = !identical ? '校验失败' : different
+      ? `A 和 B 相差 ${different} 格，处理后逐像素比较，80 格全部相同。`
+      : '当前结果只对应一张原图，所有格子都已确定。'
+    element('count').textContent = count.toLocaleString('en-US')
+    element('bits').textContent = `${bits.toFixed(2)} bit`
+    element('mean').textContent = `${mean.toFixed(2)} bit`
+    element('fill').style.width = `${100 * bits / 80}%`
+    element('description').textContent = `原来有 80 bit 的不确定性。看到这张图后，减少了 ${(80 - bits).toFixed(2)} bit。浅绿色表示剩余部分。`
+    element('example').textContent = covered ? '纯色覆盖不保留任何灰度信息，所有 2⁸⁰ 张原图都得到同一个结果。'
+      : '当前样本中，' + frequencies.flatMap((quantity, whites) => quantity
+        ? [`${quantity} 块含 ${whites} 个白格（每块 ${choices[whites].toLocaleString('en-US')} 种排法）`] : []).join('，') + '。'
+  }
+
+  controls.forEach(button => button.addEventListener('click', () => {
+    selected = button
+    render()
+  }))
+  element('new').addEventListener('click', () => {
+    original = Array.from(crypto.getRandomValues(new Uint8Array(80)), value => value & 1)
+    render()
+  })
+  element('reset').addEventListener('click', () => {
+    original = first
+    render()
+  })
+  render()
+</script>
+</html>

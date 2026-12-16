@@ -1,0 +1,1102 @@
+{
+  "region": [
+    5,
+    29,
+    418,
+    55
+  ],
+  "reconstruction_changed_channels": 0,
+  "reconstruction_max_abs": 0,
+  "reconstruction_rmse": 0.0,
+  "difference_samples": [],
+  "cleaned_repeated_glyph_band_errors": {
+    "0": [
+      {
+        "index": 0,
+        "origin": 7,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 16,
+        "origin": 151,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "x": [
+      {
+        "index": 1,
+        "origin": 16,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "4": [
+      {
+        "index": 2,
+        "origin": 24,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 28,
+        "origin": 258,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 30,
+        "origin": 276,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 34,
+        "origin": 313,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 44,
+        "origin": 399,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "1": [
+      {
+        "index": 3,
+        "origin": 33,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 6,
+        "origin": 61,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 14,
+        "origin": 134,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 17,
+        "origin": 160,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 43,
+        "origin": 390,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "8": [
+      {
+        "index": 4,
+        "origin": 42,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 13,
+        "origin": 125,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 18,
+        "origin": 169,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 36,
+        "origin": 331,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 41,
+        "origin": 371,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "b": [
+      {
+        "index": 5,
+        "origin": 51,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 32,
+        "origin": 294,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "5": [
+      {
+        "index": 7,
+        "origin": 70,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 9,
+        "origin": 88,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 23,
+        "origin": 214,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 29,
+        "origin": 267,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 31,
+        "origin": 285,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 33,
+        "origin": 304,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 37,
+        "origin": 340,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "3": [
+      {
+        "index": 8,
+        "origin": 79,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 40,
+        "origin": 362,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "2": [
+      {
+        "index": 10,
+        "origin": 97,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 20,
+        "origin": 187,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "d": [
+      {
+        "index": 11,
+        "origin": 106,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 27,
+        "origin": 248,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 42,
+        "origin": 380,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "9": [
+      {
+        "index": 12,
+        "origin": 116,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 19,
+        "origin": 178,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 22,
+        "origin": 205,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "c": [
+      {
+        "index": 15,
+        "origin": 143,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 38,
+        "origin": 349,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 45,
+        "origin": 408,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "6": [
+      {
+        "index": 21,
+        "origin": 196,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 26,
+        "origin": 239,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 35,
+        "origin": 322,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "a": [
+      {
+        "index": 24,
+        "origin": 223,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 25,
+        "origin": 231,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "f": [
+      {
+        "index": 39,
+        "origin": 357,
+        "area_error_div81_rgb": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "isolated_repeated_glyph_consistency": {
+    "0": {
+      "count": 2,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "x": {
+      "count": 1,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "4": {
+      "count": 5,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "1": {
+      "count": 5,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "8": {
+      "count": 5,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "b": {
+      "count": 2,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "5": {
+      "count": 7,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "3": {
+      "count": 2,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "2": {
+      "count": 2,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "d": {
+      "count": 3,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "9": {
+      "count": 3,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "c": {
+      "count": 3,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "6": {
+      "count": 3,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "a": {
+      "count": 2,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    },
+    "f": {
+      "count": 1,
+      "changed_channels": 0,
+      "maximum_channel_difference": 0,
+      "maximum_band_mean_difference": 0.0
+    }
+  }
+}

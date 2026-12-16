@@ -1,0 +1,4538 @@
+[
+  {
+    "heldout": "0",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.0702248875298745,
+        "chroma_rms_per_channel": 0.36550644811964494,
+        "rgb_absolute_q95": 4.0,
+        "rgb_absolute_max": 4.0,
+        "y_absolute_q95": 3.6666666666666665,
+        "y_absolute_max": 4.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.8108903605592347,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.2782789255795006,
+        1.1854066337815972,
+        1.0603933649186
+      ],
+      [
+        1.1854066337815972,
+        1.1873781280517202,
+        1.0508277483756954
+      ],
+      [
+        1.0603933649186,
+        1.0508277483756954,
+        1.0306311549772649
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.9621881776190485,
+        0.9238523201246598
+      ],
+      [
+        0.9621881776190485,
+        1.0,
+        0.9499163801674486
+      ],
+      [
+        0.9238523201246598,
+        0.9499163801674486,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "0",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.0803891386458373,
+        "chroma_rms_per_channel": 0.3976465801618495,
+        "rgb_absolute_q95": 4.0,
+        "rgb_absolute_max": 4.0,
+        "y_absolute_q95": 3.6666666666666665,
+        "y_absolute_max": 3.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.7829286239882266,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.2457141873690865,
+        1.0250923524893747,
+        1.2081883386612893
+      ],
+      [
+        1.0250923524893747,
+        0.9426150864745422,
+        1.0853870885359156
+      ],
+      [
+        1.2081883386612893,
+        1.0853870885359156,
+        1.3626357967323834
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9459901079347552,
+        0.9273326212321628
+      ],
+      [
+        0.9459901079347552,
+        1.0,
+        0.9576957518595542
+      ],
+      [
+        0.9273326212321628,
+        0.9576957518595542,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "0",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.0779314317942084,
+        "chroma_rms_per_channel": 0.3710565142938938,
+        "rgb_absolute_q95": 4.0,
+        "rgb_absolute_max": 4.0,
+        "y_absolute_q95": 3.6666666666666665,
+        "y_absolute_max": 4.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.8013245033112583,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.2101651886176372,
+        1.105472115168665,
+        1.1120164026011816
+      ],
+      [
+        1.105472115168665,
+        1.1145563217195031,
+        1.0815854540045304
+      ],
+      [
+        1.1120164026011816,
+        1.0815854540045304,
+        1.179499853531044
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9518630194972584,
+        0.9307647336484871
+      ],
+      [
+        0.9518630194972584,
+        1.0000000000000002,
+        0.9433239970251263
+      ],
+      [
+        0.9307647336484871,
+        0.9433239970251263,
+        0.9999999999999998
+      ]
+    ]
+  },
+  {
+    "heldout": "0",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.045512725982811,
+        "chroma_rms_per_channel": 0.38019827951635937,
+        "rgb_absolute_q95": 4.0,
+        "rgb_absolute_max": 4.0,
+        "y_absolute_q95": 3.6666666666666665,
+        "y_absolute_max": 4.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.8057395143487859,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.1742161381626557,
+        0.9856776916776059,
+        1.1672754697779164
+      ],
+      [
+        0.9856776916776059,
+        0.9179638860666429,
+        1.032066659397381
+      ],
+      [
+        1.1672754697779164,
+        1.032066659397381,
+        1.3057645476683095
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999998,
+        0.9493975510694659,
+        0.9426856583673912
+      ],
+      [
+        0.9493975510694659,
+        1.0,
+        0.9426761384014347
+      ],
+      [
+        0.9426856583673912,
+        0.9426761384014347,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "1",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1342,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "heldout": "1",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1342,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "heldout": "1",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1342,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "heldout": "1",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1342,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "heldout": "2",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1303,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.3272663532467485,
+        "chroma_rms_per_channel": 0.14065349556850382,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.569618214277482,
+        "chroma_rms_per_channel": 0.3264837303172223,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.2103998252988352,
+        0.12937076944710002,
+        0.10309627181113881
+      ],
+      [
+        0.12937076944710002,
+        0.16202682155160947,
+        0.08395075741805356
+      ],
+      [
+        0.10309627181113881,
+        0.08395075741805356,
+        0.13067291108123816
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.7006804777657869,
+        0.6217667446157733
+      ],
+      [
+        0.7006804777657869,
+        0.9999999999999998,
+        0.5769502678847745
+      ],
+      [
+        0.6217667446157733,
+        0.5769502678847745,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "2",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1303,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.5571308781456145,
+        "chroma_rms_per_channel": 0.1697715397649556,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5087282853557179,
+        "chroma_rms_per_channel": 0.340546163190971,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.23473989766680964,
+        0.14177103045146616,
+        0.13596847471375825
+      ],
+      [
+        0.14177103045146616,
+        0.17175321470307717,
+        0.12067249998887179
+      ],
+      [
+        0.13596847471375825,
+        0.12067249998887179,
+        0.2063336766085637
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.7060599917692645,
+        0.6178167973265106
+      ],
+      [
+        0.7060599917692645,
+        1.0,
+        0.6410188703643375
+      ],
+      [
+        0.6178167973265106,
+        0.6410188703643375,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "2",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1303,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.2823659617748974,
+        "chroma_rms_per_channel": 0.1687639846366694,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5237596863926565,
+        "chroma_rms_per_channel": 0.33037830617298874,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.18632041691572931,
+        0.10154845666235798,
+        0.07142311014683062
+      ],
+      [
+        0.10154845666235798,
+        0.15224308494189892,
+        0.07543780683004724
+      ],
+      [
+        0.07142311014683062,
+        0.07543780683004724,
+        0.11437362221868548
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.602940304461719,
+        0.4892666303443567
+      ],
+      [
+        0.602940304461719,
+        1.0,
+        0.5716856991034429
+      ],
+      [
+        0.4892666303443567,
+        0.5716856991034429,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "2",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1303,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.5502001620316468,
+        "chroma_rms_per_channel": 0.2014698271266246,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5172887185283525,
+        "chroma_rms_per_channel": 0.32068614083079994,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.22559544897177902,
+        0.13584665259526685,
+        0.13509411789658324
+      ],
+      [
+        0.13584665259526685,
+        0.1727967870905558,
+        0.11515495956763289
+      ],
+      [
+        0.13509411789658324,
+        0.11515495956763289,
+        0.20227603779220726
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.6880435734334958,
+        0.6324104735335668
+      ],
+      [
+        0.6880435734334958,
+        0.9999999999999999,
+        0.6159459395375247
+      ],
+      [
+        0.6324104735335668,
+        0.6159459395375247,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "3",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1315,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.7596165621575227,
+        "chroma_rms_per_channel": 0.28775899412316347,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.6666666666666667,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5812882856001133,
+        "chroma_rms_per_channel": 0.17440828807877895,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.24387174563022063,
+        0.2072387956100369,
+        0.1922559045907576
+      ],
+      [
+        0.2072387956100369,
+        0.30826089974470194,
+        0.2353436707054569
+      ],
+      [
+        0.1922559045907576,
+        0.2353436707054569,
+        0.25143041876510813
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.7558421298118106,
+        0.7764080577642255
+      ],
+      [
+        0.7558421298118106,
+        0.9999999999999998,
+        0.8453457873480141
+      ],
+      [
+        0.7764080577642255,
+        0.8453457873480141,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "3",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1315,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.85471924844528,
+        "chroma_rms_per_channel": 0.3545825300204323,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.30306141100842343,
+        "chroma_rms_per_channel": 0.3040356637520048,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.20154957748143626,
+        0.21615320443112027,
+        0.12699285561870863
+      ],
+      [
+        0.21615320443112027,
+        0.42623664124102,
+        0.21397055609970847
+      ],
+      [
+        0.12699285561870863,
+        0.21397055609970847,
+        0.24712412302012945
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.7374716703989251,
+        0.5690242466174229
+      ],
+      [
+        0.7374716703989251,
+        1.0000000000000002,
+        0.6592817506752037
+      ],
+      [
+        0.5690242466174229,
+        0.6592817506752037,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "3",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1315,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.737377946335151,
+        "chroma_rms_per_channel": 0.30040108380856195,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5685014655652261,
+        "chroma_rms_per_channel": 0.19105470719321316,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.24252397956692323,
+        0.20426111312494738,
+        0.17834698452607942
+      ],
+      [
+        0.20426111312494738,
+        0.313043187643463,
+        0.20952337798894755
+      ],
+      [
+        0.17834698452607942,
+        0.20952337798894755,
+        0.22385925131821233
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.741320863067752,
+        0.7654219358094154
+      ],
+      [
+        0.741320863067752,
+        1.0,
+        0.7914852670524678
+      ],
+      [
+        0.7654219358094154,
+        0.7914852670524678,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "3",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1315,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.800295678354297,
+        "chroma_rms_per_channel": 0.29155121741906387,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.2815252080268153,
+        "chroma_rms_per_channel": 0.29328493666891686,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.1848853531185739,
+        0.18636191857102483,
+        0.12573847553967904
+      ],
+      [
+        0.18636191857102483,
+        0.33181460600498325,
+        0.18994535666634127
+      ],
+      [
+        0.12573847553967904,
+        0.18994535666634127,
+        0.23467518645061936
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.7524162555688324,
+        0.6036474234822697
+      ],
+      [
+        0.7524162555688324,
+        0.9999999999999998,
+        0.6806868270981183
+      ],
+      [
+        0.6036474234822697,
+        0.6806868270981183,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "4",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1322,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.14839308490743178,
+        "chroma_rms_per_channel": 0.2098595132384723,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.3333333333333333,
+        "y_absolute_max": 0.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.06171295863515313
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "4",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1322,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.14408258590685757,
+        "chroma_rms_per_channel": 0.20376354709126457,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.3333333333333333,
+        "y_absolute_max": 0.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.05841538321635417
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "4",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1322,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.14810962125813584,
+        "chroma_rms_per_channel": 0.20945863510119817,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.3333333333333333,
+        "y_absolute_max": 0.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.061494010565216604
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "4",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1322,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.16779747496252426,
+        "chroma_rms_per_channel": 0.2373014648239617,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.3333333333333333,
+        "y_absolute_max": 0.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.07735264247999457
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "5",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5507518589808638,
+        "chroma_rms_per_channel": 0.31608553366134345,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.10058748868385062,
+        0.08188699718832806,
+        0.07562397354362951
+      ],
+      [
+        0.08188699718832806,
+        0.17310805271343507,
+        0.08451657891766148
+      ],
+      [
+        0.07562397354362951,
+        0.08451657891766148,
+        0.1119929338641398
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.6205607845347578,
+        0.7125120265546916
+      ],
+      [
+        0.6205607845347578,
+        1.0,
+        0.6069989820642542
+      ],
+      [
+        0.7125120265546916,
+        0.6069989820642542,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "5",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5953379502073393,
+        "chroma_rms_per_channel": 0.3194304472730835,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.1499935130003534,
+        0.07884207898831169,
+        0.12341041429421193
+      ],
+      [
+        0.07884207898831169,
+        0.12263582561694332,
+        0.0788319092022273
+      ],
+      [
+        0.12341041429421193,
+        0.0788319092022273,
+        0.1576421549547928
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999998,
+        0.5813171686781433,
+        0.8025634739019519
+      ],
+      [
+        0.5813171686781433,
+        0.9999999999999999,
+        0.5669662191211675
+      ],
+      [
+        0.8025634739019519,
+        0.5669662191211675,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "5",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.5327167149213875,
+        "chroma_rms_per_channel": 0.2921589979084451,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.3333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.0969861808854705,
+        0.07810558187664278,
+        0.06918222643937316
+      ],
+      [
+        0.07810558187664278,
+        0.14511815365789085,
+        0.07986230711405856
+      ],
+      [
+        0.06918222643937316,
+        0.07986230711405856,
+        0.11199461879911671
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.6583642968999993,
+        0.6638057767367533
+      ],
+      [
+        0.6583642968999993,
+        1.0,
+        0.626444213776098
+      ],
+      [
+        0.6638057767367533,
+        0.626444213776098,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "5",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1359,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.6025047872350541,
+        "chroma_rms_per_channel": 0.29549806629935305,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.6666666666666667,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.14392449758247725,
+        0.09064161842336725,
+        0.11206586747793465
+      ],
+      [
+        0.09064161842336725,
+        0.1321829078752283,
+        0.0942985892520849
+      ],
+      [
+        0.11206586747793465,
+        0.0942985892520849,
+        0.15131426131366882
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.6571622978103949,
+        0.7593920831430822
+      ],
+      [
+        0.6571622978103949,
+        1.0,
+        0.6667723986570244
+      ],
+      [
+        0.7593920831430822,
+        0.6667723986570244,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "6",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1338,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.4172019481465615,
+        "chroma_rms_per_channel": 0.2941606307190101,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 3.657698413134722,
+        "chroma_rms_per_channel": 0.46305097984121035,
+        "rgb_absolute_q95": 7.0,
+        "rgb_absolute_max": 7.0,
+        "y_absolute_q95": 6.333333333333333,
+        "y_absolute_max": 6.333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.547085201793722,
+          "2.5": 0.695067264573991,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.3234714543260759,
+        "chroma_rms_per_channel": 0.3019616978453068,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        4.326166975267381,
+        3.529848619788467,
+        3.4974159095050608
+      ],
+      [
+        3.529848619788467,
+        3.2130573145994257,
+        3.159480691241308
+      ],
+      [
+        3.4974159095050608,
+        3.159480691241308,
+        3.215545491105077
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.9467715641090668,
+        0.9377094946334386
+      ],
+      [
+        0.9467715641090668,
+        1.0,
+        0.9829448243690829
+      ],
+      [
+        0.9377094946334386,
+        0.9829448243690829,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "6",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1338,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.44726929875675986,
+        "chroma_rms_per_channel": 0.2969702516141924,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 3.393612903203297,
+        "chroma_rms_per_channel": 0.44791865823823473,
+        "rgb_absolute_q95": 6.0,
+        "rgb_absolute_max": 7.0,
+        "y_absolute_q95": 5.666666666666667,
+        "y_absolute_max": 6.333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.547085201793722,
+          "2.5": 0.7182361733931241,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.27353511333927494,
+        "chroma_rms_per_channel": 0.30305974400625485,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        3.7938024291008445,
+        3.1670382169755684,
+        2.9275337216826016
+      ],
+      [
+        3.1670382169755684,
+        2.8812126036319134,
+        2.5705347754327015
+      ],
+      [
+        2.9275337216826016,
+        2.5705347754327015,
+        2.5083590438697967
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9579179160570727,
+        0.9490076223546712
+      ],
+      [
+        0.9579179160570727,
+        1.0,
+        0.9561829163628935
+      ],
+      [
+        0.9490076223546712,
+        0.9561829163628935,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "6",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1338,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.4287849137296606,
+        "chroma_rms_per_channel": 0.2994763741177399,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 3.567800135612019,
+        "chroma_rms_per_channel": 0.4458746296340156,
+        "rgb_absolute_q95": 7.0,
+        "rgb_absolute_max": 7.0,
+        "y_absolute_q95": 6.333333333333333,
+        "y_absolute_max": 6.333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.547085201793722,
+          "2.5": 0.7212257100149477,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.36382693440650404,
+        "chroma_rms_per_channel": 0.29132391420241305,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        4.129333341279791,
+        3.3822843571048558,
+        3.2859436279029843
+      ],
+      [
+        3.3822843571048558,
+        3.0595144753145656,
+        2.8956377572589833
+      ],
+      [
+        3.2859436279029843,
+        2.8956377572589833,
+        2.912478391416269
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9515768971383831,
+        0.9475208630165378
+      ],
+      [
+        0.9515768971383831,
+        1.0,
+        0.9700332453529732
+      ],
+      [
+        0.9475208630165378,
+        0.9700332453529732,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "6",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1338,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.4195837103032424,
+        "chroma_rms_per_channel": 0.2983651406970864,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 3.4008606040771587,
+        "chroma_rms_per_channel": 0.4358917994797319,
+        "rgb_absolute_q95": 6.0,
+        "rgb_absolute_max": 7.0,
+        "y_absolute_q95": 5.666666666666667,
+        "y_absolute_max": 6.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.547085201793722,
+          "2.5": 0.71898355754858,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.2787973317078448,
+        "chroma_rms_per_channel": 0.30605905881676937,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        3.7492129776035013,
+        3.1951707523542816,
+        2.9130987593757154
+      ],
+      [
+        3.1951707523542816,
+        2.9466697110823077,
+        2.5840722435344547
+      ],
+      [
+        2.9130987593757154,
+        2.5840722435344547,
+        2.51304393009717
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.9612985491041757,
+        0.9490412997860546
+      ],
+      [
+        0.9612985491041757,
+        0.9999999999999999,
+        0.9495960106350438
+      ],
+      [
+        0.9490412997860546,
+        0.9495960106350438,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "8",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1327,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.3858416997925913,
+        "chroma_rms_per_channel": 0.31030745112856445,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.6885873709832953,
+        "chroma_rms_per_channel": 0.5774227778579418,
+        "rgb_absolute_q95": 5.0,
+        "rgb_absolute_max": 6.0,
+        "y_absolute_q95": 4.5666666666666815,
+        "y_absolute_max": 6.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.546345139412208,
+          "2.5": 0.9706103993971364,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.4693574415492995,
+        "chroma_rms_per_channel": 0.29735499823634487,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        2.4214619947262106,
+        2.141004949388904,
+        2.2212424216030886
+      ],
+      [
+        2.141004949388904,
+        2.1814911028389057,
+        2.207846693906559
+      ],
+      [
+        2.2212424216030886,
+        2.207846693906559,
+        2.729412321592835
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999998,
+        0.9315413118264123,
+        0.8640175353862493
+      ],
+      [
+        0.9315413118264123,
+        1.0,
+        0.9048104694259429
+      ],
+      [
+        0.8640175353862493,
+        0.9048104694259429,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "8",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1327,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.3715810962554001,
+        "chroma_rms_per_channel": 0.17601275710580547,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.7937712563916675,
+        "chroma_rms_per_channel": 0.6293233621628435,
+        "rgb_absolute_q95": 5.0,
+        "rgb_absolute_max": 7.0,
+        "y_absolute_q95": 4.333333333333333,
+        "y_absolute_max": 6.333333333333333,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.5357950263752826,
+          "2.5": 0.9706103993971364,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.27144673353492493,
+        "chroma_rms_per_channel": 0.3009933594420326,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        2.303401458435092,
+        2.1609429968229454,
+        2.2107215933977207
+      ],
+      [
+        2.1609429968229454,
+        2.3334479481053116,
+        2.3520469718600054
+      ],
+      [
+        2.2107215933977207,
+        2.3520469718600054,
+        2.839153314929312
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9320934010687124,
+        0.864479724813278
+      ],
+      [
+        0.9320934010687124,
+        1.0000000000000002,
+        0.9138028521854981
+      ],
+      [
+        0.864479724813278,
+        0.9138028521854981,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "8",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1327,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.4009533978274026,
+        "chroma_rms_per_channel": 0.31299414586039576,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.694653440276101,
+        "chroma_rms_per_channel": 0.5211751578624068,
+        "rgb_absolute_q95": 5.0,
+        "rgb_absolute_max": 6.0,
+        "y_absolute_q95": 5.0,
+        "y_absolute_max": 5.666666666666667,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.5388093443858327,
+          "2.5": 0.9449886963074604,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.44528096776026543,
+        "chroma_rms_per_channel": 0.3001576520648923,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        2.350311088221847,
+        2.1044264275408042,
+        2.2587373567157503
+      ],
+      [
+        2.1044264275408042,
+        2.145202652296929,
+        2.225054435705294
+      ],
+      [
+        2.2587373567157503,
+        2.225054435705294,
+        2.772978052785772
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.937209991015539,
+        0.884768890073206
+      ],
+      [
+        0.937209991015539,
+        1.0,
+        0.9122907294212729
+      ],
+      [
+        0.884768890073206,
+        0.9122907294212729,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "8",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1327,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.3446946014215825,
+        "chroma_rms_per_channel": 0.21263764990765793,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 2.7378559700494645,
+        "chroma_rms_per_channel": 0.5874856697894749,
+        "rgb_absolute_q95": 5.0,
+        "rgb_absolute_max": 6.0,
+        "y_absolute_q95": 4.666666666666667,
+        "y_absolute_max": 6.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.546345139412208,
+          "2.5": 0.9525244913338358,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.3014103442082678,
+        "chroma_rms_per_channel": 0.29707327861058025,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        2.181748986075746,
+        2.053506606127827,
+        2.1616032309247672
+      ],
+      [
+        2.053506606127827,
+        2.2135943470177595,
+        2.235880608771038
+      ],
+      [
+        2.1616032309247672,
+        2.235880608771038,
+        2.749223888848839
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999998,
+        0.9344255274954546,
+        0.8826093724588252
+      ],
+      [
+        0.9344255274954546,
+        1.0,
+        0.9063470727329223
+      ],
+      [
+        0.8826093724588252,
+        0.9063470727329223,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "9",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1336,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.2357639102122624,
+        "chroma_rms_per_channel": 0.45102824786546153,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.42755241145103073,
+        "chroma_rms_per_channel": 0.2935319596069769,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.5241217091646229,
+        0.44813641994771297,
+        0.3368939684892683
+      ],
+      [
+        0.44813641994771297,
+        0.4836430831872689,
+        0.31804029824056274
+      ],
+      [
+        0.3368939684892683,
+        0.31804029824056274,
+        0.5205007379800015
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.8900853961527565,
+        0.6450100576616328
+      ],
+      [
+        0.8900853961527565,
+        1.0,
+        0.6338828278209099
+      ],
+      [
+        0.6450100576616328,
+        0.6338828278209099,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "9",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1336,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.2132145540772596,
+        "chroma_rms_per_channel": 0.4502900669323174,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 3.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.9925149700598802,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.3156486420102698,
+        "chroma_rms_per_channel": 0.30328650029986237,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.5178765877279548,
+        0.37968890021303947,
+        0.32687420268022715
+      ],
+      [
+        0.37968890021303947,
+        0.4501657403934066,
+        0.3484275521829101
+      ],
+      [
+        0.32687420268022715,
+        0.3484275521829101,
+        0.5151551152748614
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.7863729068816806,
+        0.6328466707161104
+      ],
+      [
+        0.7863729068816806,
+        1.0,
+        0.7235311967783808
+      ],
+      [
+        0.6328466707161104,
+        0.7235311967783808,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "9",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1336,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.2034409526079122,
+        "chroma_rms_per_channel": 0.408044522899153,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.4302670572086156,
+        "chroma_rms_per_channel": 0.2878095400387648,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.49737809133419186,
+        0.3869635323812156,
+        0.3619773181363912
+      ],
+      [
+        0.3869635323812156,
+        0.42007898353532125,
+        0.3081725244295507
+      ],
+      [
+        0.3619773181363912,
+        0.3081725244295507,
+        0.5082878913996208
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.8465668063806915,
+        0.7199181957526973
+      ],
+      [
+        0.8465668063806915,
+        1.0,
+        0.6669197163399374
+      ],
+      [
+        0.7199181957526973,
+        0.6669197163399374,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "9",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1336,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.1529706489608786,
+        "chroma_rms_per_channel": 0.4365990866630963,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.33890061386956943,
+        "chroma_rms_per_channel": 0.3041080453722762,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.4933160880634428,
+        0.316754063622193,
+        0.3145287911822965
+      ],
+      [
+        0.316754063622193,
+        0.37402509679918605,
+        0.2936657256985662
+      ],
+      [
+        0.3145287911822965,
+        0.2936657256985662,
+        0.468869535697787
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.737410273188047,
+        0.6539909799684067
+      ],
+      [
+        0.737410273188047,
+        1.0000000000000002,
+        0.7012564715992401
+      ],
+      [
+        0.6539909799684067,
+        0.7012564715992401,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "a",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1197,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.7139978998716111,
+        "chroma_rms_per_channel": 0.3118977999779973,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.44256075336774264,
+        "chroma_rms_per_channel": 0.28645592040957385,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.19695586847030705,
+        0.1843905647746676,
+        0.14648095013143597
+      ],
+      [
+        0.1843905647746676,
+        0.3697616061199053,
+        0.27059183086159483
+      ],
+      [
+        0.14648095013143597,
+        0.27059183086159483,
+        0.2910667259296553
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.683271528767702,
+        0.6117872265847185
+      ],
+      [
+        0.683271528767702,
+        1.0000000000000002,
+        0.8248167911791956
+      ],
+      [
+        0.6117872265847185,
+        0.8248167911791956,
+        0.9999999999999998
+      ]
+    ]
+  },
+  {
+    "heldout": "a",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1197,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.7408590827216252,
+        "chroma_rms_per_channel": 0.3362445967594164,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 1.6666666666666667,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.33165828085602383,
+        "chroma_rms_per_channel": 0.30406143394263335,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.3367268372106269,
+        0.19406121307601706,
+        0.1463466775884274
+      ],
+      [
+        0.19406121307601706,
+        0.272164782119323,
+        0.17733757172256773
+      ],
+      [
+        0.1463466775884274,
+        0.17733757172256773,
+        0.210407789824302
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.6410382035479602,
+        0.5498105823706342
+      ],
+      [
+        0.6410382035479602,
+        1.0000000000000002,
+        0.7410608778713843
+      ],
+      [
+        0.5498105823706342,
+        0.7410608778713843,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "a",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1197,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.711979941248346,
+        "chroma_rms_per_channel": 0.32643943244334184,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 1.6666666666666667,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.40989343023885494,
+        "chroma_rms_per_channel": 0.28935763012888227,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 0.6666666666666666,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.2313625288848981,
+        0.19331592677143514,
+        0.14622722079106265
+      ],
+      [
+        0.19331592677143514,
+        0.3431221197530992,
+        0.21473468567736728
+      ],
+      [
+        0.14622722079106265,
+        0.21473468567736728,
+        0.257275655868235
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.6861147666881326,
+        0.5993525639147697
+      ],
+      [
+        0.6861147666881326,
+        1.0000000000000002,
+        0.7227340162289937
+      ],
+      [
+        0.5993525639147697,
+        0.7227340162289937,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "a",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1197,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.7158805179593086,
+        "chroma_rms_per_channel": 0.33734704101818924,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 1.6666666666666667,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.4035027181026144,
+        "chroma_rms_per_channel": 0.2887153260512687,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 1.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 1.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.31310929753973876,
+        0.21407201072938528,
+        0.15616207029489687
+      ],
+      [
+        0.21407201072938528,
+        0.3036329604574622,
+        0.17868564943773557
+      ],
+      [
+        0.15616207029489687,
+        0.17868564943773557,
+        0.22455923156701055
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.6942844675423746,
+        0.5889278865952351
+      ],
+      [
+        0.6942844675423746,
+        0.9999999999999998,
+        0.6843050755189984
+      ],
+      [
+        0.5889278865952351,
+        0.6843050755189984,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "b",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1415,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.3020174011575874,
+        "chroma_rms_per_channel": 0.21741963933398326,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.47228507452912094,
+        0.4679264511444712,
+        0.4477410359141016
+      ],
+      [
+        0.4679264511444712,
+        0.5169218318607565,
+        0.4925015736204849
+      ],
+      [
+        0.4477410359141016,
+        0.4925015736204849,
+        0.4895549346183793
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.9470284981211063,
+        0.9311594883369863
+      ],
+      [
+        0.9470284981211063,
+        1.0,
+        0.979026548562901
+      ],
+      [
+        0.9311594883369863,
+        0.979026548562901,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "b",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1415,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.3543688124921056,
+        "chroma_rms_per_channel": 0.26376513329812373,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.3333333333333335,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.6896484082288055,
+        0.5244650523041259,
+        0.5539300546520606
+      ],
+      [
+        0.5244650523041259,
+        0.4420172759658313,
+        0.44256235366994345
+      ],
+      [
+        0.5539300546520606,
+        0.44256235366994345,
+        0.48726649637151653
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.94991132039023,
+        0.9555596105139578
+      ],
+      [
+        0.94991132039023,
+        1.0,
+        0.9536116996870517
+      ],
+      [
+        0.9555596105139578,
+        0.9536116996870517,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "b",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1415,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.2845920280171559,
+        "chroma_rms_per_channel": 0.262272392770232,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.3333333333333335,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.4695137262999307,
+        0.4530095283135174,
+        0.42968147923653893
+      ],
+      [
+        0.4530095283135174,
+        0.513663022083947,
+        0.46900217476015754
+      ],
+      [
+        0.42968147923653893,
+        0.46900217476015754,
+        0.47160900055394583
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9224525564240592,
+        0.9131275483478165
+      ],
+      [
+        0.9224525564240592,
+        0.9999999999999998,
+        0.9528941545170747
+      ],
+      [
+        0.9131275483478165,
+        0.9528941545170747,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "b",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1415,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.3350107234489152,
+        "chroma_rms_per_channel": 0.23744484615722325,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.3333333333333335,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.6101162425385075,
+        0.5231699654413918,
+        0.49937166195412075
+      ],
+      [
+        0.5231699654413918,
+        0.4973537643110514,
+        0.4570619201611246
+      ],
+      [
+        0.49937166195412075,
+        0.4570619201611246,
+        0.4538845389986185
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.9497379795451892,
+        0.9489534422457128
+      ],
+      [
+        0.9497379795451892,
+        1.0,
+        0.9619879687433225
+      ],
+      [
+        0.9489534422457128,
+        0.9619879687433225,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "c",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1183,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.0280192208134924,
+        "chroma_rms_per_channel": 0.31463474390465074,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.6666666666666667,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.34567988886781337,
+        0.315214076531399,
+        0.2428252809833048
+      ],
+      [
+        0.315214076531399,
+        0.36666901739315116,
+        0.26205827387426006
+      ],
+      [
+        0.2428252809833048,
+        0.26205827387426006,
+        0.25436321837326603
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.8853835308848202,
+        0.8188977680878098
+      ],
+      [
+        0.8853835308848202,
+        1.0000000000000002,
+        0.8580915257959821
+      ],
+      [
+        0.8188977680878098,
+        0.8580915257959821,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "c",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1183,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.1295363441587127,
+        "chroma_rms_per_channel": 0.28879711859966334,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.4431209960218423,
+        0.3858628579815173,
+        0.3244781625451114
+      ],
+      [
+        0.3858628579815173,
+        0.38684015663462473,
+        0.3030026083533942
+      ],
+      [
+        0.3244781625451114,
+        0.3030026083533942,
+        0.3059364103072472
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.9319788082518596,
+        0.8812694730624032
+      ],
+      [
+        0.9319788082518596,
+        1.0000000000000002,
+        0.880775059746159
+      ],
+      [
+        0.8812694730624032,
+        0.880775059746159,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "c",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1183,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.0046851830721029,
+        "chroma_rms_per_channel": 0.3161237950240501,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.6666666666666667,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.3508379863422641,
+        0.2910031820577433,
+        0.24858797577988406
+      ],
+      [
+        0.2910031820577433,
+        0.3266064435954235,
+        0.236317818856179
+      ],
+      [
+        0.24858797577988406,
+        0.236317818856179,
+        0.24752451029444425
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.8596705688658021,
+        0.8435633602770503
+      ],
+      [
+        0.8596705688658021,
+        1.0000000000000002,
+        0.8311415430849992
+      ],
+      [
+        0.8435633602770503,
+        0.8311415430849992,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "c",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1183,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.0788400869112635,
+        "chroma_rms_per_channel": 0.33121332030644146,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.425062016294338,
+        0.3697965160327545,
+        0.27431548591898536
+      ],
+      [
+        0.3697965160327545,
+        0.3979125548807069,
+        0.26557554837843605
+      ],
+      [
+        0.27431548591898536,
+        0.26557554837843605,
+        0.24535961826744015
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0000000000000002,
+        0.8991721460484731,
+        0.8494202941980852
+      ],
+      [
+        0.8991721460484731,
+        1.0000000000000002,
+        0.8499487160660227
+      ],
+      [
+        0.8494202941980852,
+        0.8499487160660227,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "d",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1427,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.1727989800630136,
+        "chroma_rms_per_channel": 0.23906433406154756,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.3877886859345768,
+        0.39264299764005595,
+        0.3436227669751375
+      ],
+      [
+        0.39264299764005595,
+        0.4390504009239034,
+        0.36806034925023035
+      ],
+      [
+        0.3436227669751375,
+        0.36806034925023035,
+        0.3619492345006114
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.9515751687485008,
+        0.9171925793624766
+      ],
+      [
+        0.9515751687485008,
+        0.9999999999999999,
+        0.9232897487200171
+      ],
+      [
+        0.9171925793624766,
+        0.9232897487200171,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "d",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1427,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.175020977379794,
+        "chroma_rms_per_channel": 0.3569097469510464,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.41795916317921505,
+        0.46172126566637084,
+        0.29369442679780405
+      ],
+      [
+        0.46172126566637084,
+        0.5812977140899029,
+        0.3192812950943787
+      ],
+      [
+        0.29369442679780405,
+        0.3192812950943787,
+        0.2568398291079799
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.936728307089505,
+        0.8963912193222426
+      ],
+      [
+        0.936728307089505,
+        1.0000000000000002,
+        0.8263099506770684
+      ],
+      [
+        0.8963912193222426,
+        0.8263099506770684,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "d",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1427,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.194507140965921,
+        "chroma_rms_per_channel": 0.23010243530370308,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.3956933156066868,
+        0.38203734388198335,
+        0.37751600748360475
+      ],
+      [
+        0.38203734388198335,
+        0.42058137783335203,
+        0.38633906175296356
+      ],
+      [
+        0.37751600748360475,
+        0.38633906175296356,
+        0.4088537266382076
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.9364863257214475,
+        0.9385815958861519
+      ],
+      [
+        0.9364863257214475,
+        0.9999999999999999,
+        0.9316646570760504
+      ],
+      [
+        0.9385815958861519,
+        0.9316646570760504,
+        0.9999999999999999
+      ]
+    ]
+  },
+  {
+    "heldout": "d",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1427,
+    "band_metrics": [
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 1.1577646156452566,
+        "chroma_rms_per_channel": 0.2745392464959101,
+        "rgb_absolute_q95": 2.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 2.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.42073375728877704,
+        0.40659177587555234,
+        0.3251306031650281
+      ],
+      [
+        0.40659177587555234,
+        0.43499018702505265,
+        0.32890756155758905
+      ],
+      [
+        0.3251306031650281,
+        0.32890756155758905,
+        0.31531653666384096
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        0.9999999999999999,
+        0.9504191551108838,
+        0.8926491514180886
+      ],
+      [
+        0.9504191551108838,
+        1.0,
+        0.8880977181835134
+      ],
+      [
+        0.8926491514180886,
+        0.8880977181835134,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "f",
+    "phase": 0,
+    "rounding": "floor",
+    "affected_cell_count": 1040,
+    "band_metrics": [
+      {
+        "achromatic_rms": 1.3925933503059102,
+        "chroma_rms_per_channel": 0.5743818676756169,
+        "rgb_absolute_q95": 3.0,
+        "rgb_absolute_max": 5.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 3.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.9836538461538461,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.7056699550569554,
+        "chroma_rms_per_channel": 0.36922186598952444,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 2.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.272546982514172,
+        0.7664654598367051,
+        0.4825024046168866
+      ],
+      [
+        0.7664654598367051,
+        0.587324586282603,
+        0.33848990060916767
+      ],
+      [
+        0.4825024046168866,
+        0.33848990060916767,
+        0.3358074169071286
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.8865772543495131,
+        0.7381037762863081
+      ],
+      [
+        0.8865772543495131,
+        1.0,
+        0.7621869043317522
+      ],
+      [
+        0.7381037762863081,
+        0.7621869043317522,
+        1.0000000000000002
+      ]
+    ]
+  },
+  {
+    "heldout": "f",
+    "phase": 0,
+    "rounding": "round",
+    "affected_cell_count": 1040,
+    "band_metrics": [
+      {
+        "achromatic_rms": 1.1890256730962756,
+        "chroma_rms_per_channel": 0.5063696835418333,
+        "rgb_absolute_q95": 3.0,
+        "rgb_absolute_max": 5.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 3.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.9836538461538461,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.6919871052600286,
+        "chroma_rms_per_channel": 0.3938631807216881,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.3333333333333333,
+        "y_absolute_max": 2.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.0029051676655436,
+        0.5125309311827586,
+        0.4144326337336949
+      ],
+      [
+        0.5125309311827586,
+        0.38792471288463676,
+        0.2791575209016675
+      ],
+      [
+        0.4144326337336949,
+        0.2791575209016675,
+        0.37788245739512155
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.8217059314158933,
+        0.6732023847957108
+      ],
+      [
+        0.8217059314158933,
+        1.0000000000000002,
+        0.7291170325590296
+      ],
+      [
+        0.6732023847957108,
+        0.7291170325590296,
+        1.0
+      ]
+    ]
+  },
+  {
+    "heldout": "f",
+    "phase": 0.25,
+    "rounding": "floor",
+    "affected_cell_count": 1040,
+    "band_metrics": [
+      {
+        "achromatic_rms": 1.3656734977893152,
+        "chroma_rms_per_channel": 0.5650051054908878,
+        "rgb_absolute_q95": 3.0,
+        "rgb_absolute_max": 5.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 3.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.9855769230769231,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.6389260487149477,
+        "chroma_rms_per_channel": 0.3421900306759639,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        1.1804892059420717,
+        0.7075358020732982,
+        0.45233782195147787
+      ],
+      [
+        0.7075358020732982,
+        0.5559670464728336,
+        0.30812534425071386
+      ],
+      [
+        0.45233782195147787,
+        0.30812534425071386,
+        0.3039431606119513
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.8733591709009281,
+        0.7551543087379851
+      ],
+      [
+        0.8733591709009281,
+        1.0,
+        0.7495605287455869
+      ],
+      [
+        0.7551543087379851,
+        0.7495605287455869,
+        0.9999999999999998
+      ]
+    ]
+  },
+  {
+    "heldout": "f",
+    "phase": 0.25,
+    "rounding": "round",
+    "affected_cell_count": 1040,
+    "band_metrics": [
+      {
+        "achromatic_rms": 1.2135717573577636,
+        "chroma_rms_per_channel": 0.4675358206487965,
+        "rgb_absolute_q95": 3.0,
+        "rgb_absolute_max": 5.0,
+        "y_absolute_q95": 2.0,
+        "y_absolute_max": 3.6666666666666665,
+        "within_1_96sigma_fraction": {
+          "1.5": 0.9855769230769231,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.6537204504606134,
+        "chroma_rms_per_channel": 0.3610289189827878,
+        "rgb_absolute_q95": 1.0,
+        "rgb_absolute_max": 3.0,
+        "y_absolute_q95": 1.0,
+        "y_absolute_max": 2.3333333333333335,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      },
+      {
+        "achromatic_rms": 0.0,
+        "chroma_rms_per_channel": 0.0,
+        "rgb_absolute_q95": 0.0,
+        "rgb_absolute_max": 0.0,
+        "y_absolute_q95": 0.0,
+        "y_absolute_max": 0.0,
+        "within_1_96sigma_fraction": {
+          "1.5": 1.0,
+          "2.5": 1.0,
+          "3.5": 1.0
+        }
+      }
+    ],
+    "rgb_covariance": [
+      [
+        0.9312337123174121,
+        0.5318141087297904,
+        0.4165006042370482
+      ],
+      [
+        0.5318141087297904,
+        0.4426698234970007,
+        0.2875724467901577
+      ],
+      [
+        0.4165006042370482,
+        0.2875724467901577,
+        0.33408051150516854
+      ]
+    ],
+    "rgb_correlation": [
+      [
+        1.0,
+        0.8283055114463336,
+        0.7467250487853601
+      ],
+      [
+        0.8283055114463336,
+        1.0,
+        0.7477935982837542
+      ],
+      [
+        0.7467250487853601,
+        0.7477935982837542,
+        1.0000000000000002
+      ]
+    ]
+  }
+]
